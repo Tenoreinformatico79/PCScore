@@ -17,8 +17,10 @@ WinSAT è un test DirectX di base e può risultare ottimistico sulle schede inte
 
 ## Come si usa
 
-1. Scarica la release ZIP dalla sezione **Releases** di questa repository
-   ed estraila (o copia la cartella su chiavetta/USB).
+1. Scarica lo ZIP e estrailo (o copia la cartella su chiavetta/USB):
+   - 📥 **[Scarica PCScore (ZIP)](https://github.com/Tenoreinformatico79/PCScore/archive/refs/heads/main.zip)**
+   - oppure pulsante verde **Code** in alto → **Download ZIP**
+   - oppure dalla sezione [Releases](https://github.com/Tenoreinformatico79/PCScore/releases)
 2. Doppio clic su **`AvviaPCTools.vbs`** — nessuna installazione, solo Windows 10/11
    (usa PowerShell e WPF integrati).
 3. Premi **“Esegui test WinSAT”**.

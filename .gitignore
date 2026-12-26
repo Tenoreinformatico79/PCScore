@@ -1,0 +1,11 @@
+# File generati a runtime dall'app (non versionare)
+pcscore_lang.txt
+pcscore_debug.log
+pcscore_winsat_admin.json
+
+# Sistema / editor
+desktop.ini
+Thumbs.db
+*.tmp
+.vs/
+.idea/

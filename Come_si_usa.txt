@@ -1,0 +1,62 @@
+PCTools - Punteggio Hardware del PC
+di Tenoreinformatico
+
+PUNTEGGI UFFICIALI DI WINDOWS tramite WinSAT: l'app esegue direttamente
+il comando  Get-CimInstance Win32_WinSAT  sul PC in uso e riporta i
+risultati nella finestra (niente PowerShell, niente dati salvati o
+inventati: i punteggi sono quelli che Windows ha calcolato su quel PC).
+
+LINGUA
+In alto a destra c'è il menu a tendina "Lingua": scegli Italiano o
+English. La scelta viene salvata nella cartella dell'app e viene
+riproposta al prossimo avvio.
+
+COME SI USA
+1. Copia questa cartella intera sul PC da valutare (chiavetta USB,
+   OneDrive, ecc.): è portable e non richiede installazione.
+2. Doppio clic su "AvviaPCTools.vbs": si apre la finestra.
+3. Premi "Esegui test WinSAT": l'app esegue Get-CimInstance
+   Win32_WinSAT e mostra i punteggi dell'ultima valutazione WinSAT
+   di QUELLO SPECIFICO PC (nel testo in basso vedi anche il nome del
+   PC e l'ora della lettura, per controllare che i dati siano reali).
+4. Pulsante "Esegui come amministratore": esegue lo stesso comando con
+   privilegi di amministratore (serve la conferma UAC). Utile solo se
+   la lettura standard venisse bloccata da policy aziendali.
+
+SE IL PC NON HA PUNTEGGI
+Se su un PC non è mai stata eseguita una valutazione WinSAT, l'app te
+lo dice. Per generarne una: Terminale (Amministratore) e poi il
+comando  winsat formal  (5-15 minuti), quindi premi di nuovo il pulsante.
+
+LE COMPONENTI
+- Processore, Memoria, Disco, Grafica 3D, Grafica Desktop:
+  punteggi 1,0 - 9,9 calcolati da WinSAT.
+- Punteggio del sistema: il punteggio più basso tra le componenti
+  (come l'indice di Windows 7).
+
+ATTENZIONE ALLA SCHEDA VIDEO
+Il punteggio "Grafica 3D" di WinSAT è un test DirectX di base: può
+risultare alto (9,9) anche su schede integrate che non reggono il
+gaming moderno. Per questo la sezione "Risultati" contiene anche
+"Scheda video reale": modello esatto, integrata o dedicata, memoria
+video reale (letta dal sistema, non limitata a 4 GB) e data del
+driver, con un verdetto onesto basato sulla scheda vera, non sul
+punteggio WinSAT.
+
+REQUISITI
+- Windows 10 o 11 (usa solo componenti integrati: PowerShell e WPF)
+
+CONTENUTO
+- PCScore.ps1        l'applicazione
+- AvviaPCTools.vbs   launcher senza finestra di console
+- PCTools.ico        icona dell'app
+- Come_si_usa.txt    questo file
+
+NOTA SUI PUNTEGGI
+I punteggi sono quelli ufficiali di WinSAT calcolati dal sistema su
+ogni singolo PC: per verificarlo, l'app mostra il nome del PC e l'ora
+della lettura accanto ai risultati.
+
+Suggerimento: per averla sempre a portata di mano, crea una copia
+di AvviaPCTools.vbs sul desktop del PC e, se vuoi, cambiane il nome
+in "Punteggio PC".
